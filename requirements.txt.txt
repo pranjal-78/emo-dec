@@ -1,0 +1,7 @@
+streamlit>=1.37.0
+deepface>=0.0.93
+opencv-python-headless>=4.9.0
+matplotlib>=3.8.0
+numpy>=1.26.0
+tensorflow>=2.16.0
+keras>=3.3.0
